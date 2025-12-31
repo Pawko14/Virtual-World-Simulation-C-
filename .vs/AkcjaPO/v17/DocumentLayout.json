@@ -1,0 +1,536 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Zwierze.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|solutionrelative:AkcjaPO\\Zwierze.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Czlowiek.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|solutionrelative:AkcjaPO\\Czlowiek.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Lis.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|solutionrelative:AkcjaPO\\Lis.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Lis.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|solutionrelative:AkcjaPO\\Lis.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Antylopa.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|solutionrelative:AkcjaPO\\Antylopa.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Antylopa.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|solutionrelative:AkcjaPO\\Antylopa.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Organizm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|solutionrelative:AkcjaPO\\Organizm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Organizm.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|solutionrelative:AkcjaPO\\Organizm.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|solutionrelative:AkcjaPO\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Barszcz.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|solutionrelative:AkcjaPO\\Barszcz.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Guarana.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|solutionrelative:AkcjaPO\\Guarana.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Jagoda.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|solutionrelative:AkcjaPO\\Jagoda.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Mlecz.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|solutionrelative:AkcjaPO\\Mlecz.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Trawa.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|solutionrelative:AkcjaPO\\Trawa.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Roslina.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|solutionrelative:AkcjaPO\\Roslina.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\World.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|solutionrelative:AkcjaPO\\World.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Wilk.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|solutionrelative:AkcjaPO\\Wilk.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Zolw.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|solutionrelative:AkcjaPO\\Zolw.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Owca.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|solutionrelative:AkcjaPO\\Owca.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\World.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|solutionrelative:AkcjaPO\\World.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Wilk.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|solutionrelative:AkcjaPO\\Wilk.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Czlowiek.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|solutionrelative:AkcjaPO\\Czlowiek.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Zwierze.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|solutionrelative:AkcjaPO\\Zwierze.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Trawa.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|solutionrelative:AkcjaPO\\Trawa.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Zolw.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|solutionrelative:AkcjaPO\\Zolw.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Barszcz.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|solutionrelative:AkcjaPO\\Barszcz.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Owca.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|solutionrelative:AkcjaPO\\Owca.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Roslina.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|solutionrelative:AkcjaPO\\Roslina.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Mlecz.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|solutionrelative:AkcjaPO\\Mlecz.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Jagoda.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B44D75F4-784A-41E5-87C3-C2B257CEA381}|AkcjaPO\\AkcjaPO.vcxproj|solutionrelative:AkcjaPO\\Jagoda.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 26,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Organizm.cpp",
+              "DocumentMoniker": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Organizm.cpp",
+              "RelativeDocumentMoniker": "AkcjaPO\\Organizm.cpp",
+              "ToolTip": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Organizm.cpp",
+              "RelativeToolTip": "AkcjaPO\\Organizm.cpp",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAACoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-29T15:38:41.837Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Organizm.h",
+              "DocumentMoniker": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Organizm.h",
+              "RelativeDocumentMoniker": "AkcjaPO\\Organizm.h",
+              "ToolTip": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Organizm.h",
+              "RelativeToolTip": "AkcjaPO\\Organizm.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-29T14:07:44.094Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Antylopa.h",
+              "DocumentMoniker": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Antylopa.h",
+              "RelativeDocumentMoniker": "AkcjaPO\\Antylopa.h",
+              "ToolTip": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Antylopa.h",
+              "RelativeToolTip": "AkcjaPO\\Antylopa.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-04-25T14:02:59.31Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Antylopa.cpp",
+              "DocumentMoniker": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Antylopa.cpp",
+              "RelativeDocumentMoniker": "AkcjaPO\\Antylopa.cpp",
+              "ToolTip": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Antylopa.cpp",
+              "RelativeToolTip": "AkcjaPO\\Antylopa.cpp",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAwwH0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-25T14:03:01.951Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Lis.h",
+              "DocumentMoniker": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Lis.h",
+              "RelativeDocumentMoniker": "AkcjaPO\\Lis.h",
+              "ToolTip": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Lis.h",
+              "RelativeToolTip": "AkcjaPO\\Lis.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-04-25T14:03:06.397Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Lis.cpp",
+              "DocumentMoniker": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Lis.cpp",
+              "RelativeDocumentMoniker": "AkcjaPO\\Lis.cpp",
+              "ToolTip": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Lis.cpp",
+              "RelativeToolTip": "AkcjaPO\\Lis.cpp",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAACoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-25T14:03:09.643Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Owca.h",
+              "DocumentMoniker": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Owca.h",
+              "RelativeDocumentMoniker": "AkcjaPO\\Owca.h",
+              "ToolTip": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Owca.h",
+              "RelativeToolTip": "AkcjaPO\\Owca.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-04-25T14:03:14.457Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Owca.cpp",
+              "DocumentMoniker": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Owca.cpp",
+              "RelativeDocumentMoniker": "AkcjaPO\\Owca.cpp",
+              "ToolTip": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Owca.cpp",
+              "RelativeToolTip": "AkcjaPO\\Owca.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-25T14:03:17.388Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Wilk.h",
+              "DocumentMoniker": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Wilk.h",
+              "RelativeDocumentMoniker": "AkcjaPO\\Wilk.h",
+              "ToolTip": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Wilk.h",
+              "RelativeToolTip": "AkcjaPO\\Wilk.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-04-25T14:03:21.377Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Wilk.cpp",
+              "DocumentMoniker": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Wilk.cpp",
+              "RelativeDocumentMoniker": "AkcjaPO\\Wilk.cpp",
+              "ToolTip": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Wilk.cpp",
+              "RelativeToolTip": "AkcjaPO\\Wilk.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-25T14:03:23.906Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Zolw.h",
+              "DocumentMoniker": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Zolw.h",
+              "RelativeDocumentMoniker": "AkcjaPO\\Zolw.h",
+              "ToolTip": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Zolw.h",
+              "RelativeToolTip": "AkcjaPO\\Zolw.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-04-25T14:03:27.423Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Zolw.cpp",
+              "DocumentMoniker": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Zolw.cpp",
+              "RelativeDocumentMoniker": "AkcjaPO\\Zolw.cpp",
+              "ToolTip": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Zolw.cpp*",
+              "RelativeToolTip": "AkcjaPO\\Zolw.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-25T14:03:29.602Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Roslina.h",
+              "DocumentMoniker": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Roslina.h",
+              "RelativeDocumentMoniker": "AkcjaPO\\Roslina.h",
+              "ToolTip": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Roslina.h",
+              "RelativeToolTip": "AkcjaPO\\Roslina.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-04-25T14:07:23.835Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Roslina.cpp",
+              "DocumentMoniker": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Roslina.cpp",
+              "RelativeDocumentMoniker": "AkcjaPO\\Roslina.cpp",
+              "ToolTip": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Roslina.cpp",
+              "RelativeToolTip": "AkcjaPO\\Roslina.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAkwCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-25T14:07:27.537Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Trawa.h",
+              "DocumentMoniker": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Trawa.h",
+              "RelativeDocumentMoniker": "AkcjaPO\\Trawa.h",
+              "ToolTip": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Trawa.h",
+              "RelativeToolTip": "AkcjaPO\\Trawa.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-04-25T14:07:32.488Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Trawa.cpp",
+              "DocumentMoniker": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Trawa.cpp",
+              "RelativeDocumentMoniker": "AkcjaPO\\Trawa.cpp",
+              "ToolTip": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Trawa.cpp",
+              "RelativeToolTip": "AkcjaPO\\Trawa.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-25T14:07:36.61Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Mlecz.h",
+              "DocumentMoniker": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Mlecz.h",
+              "RelativeDocumentMoniker": "AkcjaPO\\Mlecz.h",
+              "ToolTip": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Mlecz.h",
+              "RelativeToolTip": "AkcjaPO\\Mlecz.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-04-25T14:07:40.652Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Mlecz.cpp",
+              "DocumentMoniker": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Mlecz.cpp",
+              "RelativeDocumentMoniker": "AkcjaPO\\Mlecz.cpp",
+              "ToolTip": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Mlecz.cpp",
+              "RelativeToolTip": "AkcjaPO\\Mlecz.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-25T14:07:44.441Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Jagoda.h",
+              "DocumentMoniker": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Jagoda.h",
+              "RelativeDocumentMoniker": "AkcjaPO\\Jagoda.h",
+              "ToolTip": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Jagoda.h",
+              "RelativeToolTip": "AkcjaPO\\Jagoda.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-04-25T14:07:53.637Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Jagoda.cpp",
+              "DocumentMoniker": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Jagoda.cpp",
+              "RelativeDocumentMoniker": "AkcjaPO\\Jagoda.cpp",
+              "ToolTip": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Jagoda.cpp",
+              "RelativeToolTip": "AkcjaPO\\Jagoda.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-25T14:07:56.709Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Barszcz.h",
+              "DocumentMoniker": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Barszcz.h",
+              "RelativeDocumentMoniker": "AkcjaPO\\Barszcz.h",
+              "ToolTip": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Barszcz.h",
+              "RelativeToolTip": "AkcjaPO\\Barszcz.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-04-25T14:09:26.856Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Barszcz.cpp",
+              "DocumentMoniker": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Barszcz.cpp",
+              "RelativeDocumentMoniker": "AkcjaPO\\Barszcz.cpp",
+              "ToolTip": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Barszcz.cpp",
+              "RelativeToolTip": "AkcjaPO\\Barszcz.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAkwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-25T14:10:03.857Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\main.cpp",
+              "RelativeDocumentMoniker": "AkcjaPO\\main.cpp",
+              "ToolTip": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\main.cpp",
+              "RelativeToolTip": "AkcjaPO\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-25T14:52:24.38Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Czlowiek.h",
+              "DocumentMoniker": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Czlowiek.h",
+              "RelativeDocumentMoniker": "AkcjaPO\\Czlowiek.h",
+              "ToolTip": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Czlowiek.h",
+              "RelativeToolTip": "AkcjaPO\\Czlowiek.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-04-25T15:27:43.891Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Czlowiek.cpp",
+              "DocumentMoniker": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Czlowiek.cpp",
+              "RelativeDocumentMoniker": "AkcjaPO\\Czlowiek.cpp",
+              "ToolTip": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Czlowiek.cpp",
+              "RelativeToolTip": "AkcjaPO\\Czlowiek.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-25T15:28:09.884Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Zwierze.h",
+              "DocumentMoniker": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Zwierze.h",
+              "RelativeDocumentMoniker": "AkcjaPO\\Zwierze.h",
+              "ToolTip": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Zwierze.h",
+              "RelativeToolTip": "AkcjaPO\\Zwierze.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-04-28T21:01:37.215Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Zwierze.cpp",
+              "DocumentMoniker": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Zwierze.cpp",
+              "RelativeDocumentMoniker": "AkcjaPO\\Zwierze.cpp",
+              "ToolTip": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Zwierze.cpp",
+              "RelativeToolTip": "AkcjaPO\\Zwierze.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-28T20:53:50.36Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Guarana.cpp",
+              "DocumentMoniker": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Guarana.cpp",
+              "RelativeDocumentMoniker": "AkcjaPO\\Guarana.cpp",
+              "ToolTip": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\Guarana.cpp",
+              "RelativeToolTip": "AkcjaPO\\Guarana.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-05-13T19:20:35.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "World.h",
+              "DocumentMoniker": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\World.h",
+              "RelativeDocumentMoniker": "AkcjaPO\\World.h",
+              "ToolTip": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\World.h",
+              "RelativeToolTip": "AkcjaPO\\World.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-04-28T20:11:35.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "World.cpp",
+              "DocumentMoniker": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\World.cpp",
+              "RelativeDocumentMoniker": "AkcjaPO\\World.cpp",
+              "ToolTip": "C:\\Users\\Krajes\\source\\repos\\AkcjaPO\\AkcjaPO\\World.cpp",
+              "RelativeToolTip": "AkcjaPO\\World.cpp",
+              "ViewState": "AgIAABgAAAAAAAAAAAAUwCgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-28T20:09:53.92Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
